@@ -1,22 +1,5 @@
 import Image from 'next/image'
-
-const categories = [
-    {
-        number: '01',
-        title: 'Выпечка',
-        description: 'Для уютного завтрака или небольшой паузы.',
-    },
-    {
-        number: '02',
-        title: 'Обеды',
-        description: 'Когда хочется сделать перерыв и вкусно поесть.',
-    },
-    {
-        number: '03',
-        title: 'Десерты',
-        description: 'Маленький повод порадовать себя.',
-    },
-]
+import Assortment from '@/components/Assortment'
 
 export default function Home() {
     return (
@@ -73,16 +56,6 @@ export default function Home() {
                             </p>
                         </div>
 
-                        {/* <div className='brand-card' aria-label='Буфетта. Ждём в гости'>
-                            <div className='brand-card-inner'>
-                                <span className='brand-card-label'>Приятно познакомиться</span>
-                                <span className='brand-card-name'>Буфетта</span>
-                                <span className='brand-card-caption'>гастрокулинария</span>
-                                <span className='brand-card-divider' aria-hidden='true' />
-                                <p>У каждого дня есть место для вкусной паузы.</p>
-                            </div>
-                            <div className='stripes' aria-hidden='true' />
-                        </div> */}
                         <div className='hero-visual'>
                             <div className='hero-photo'>
                                 <Image
@@ -106,28 +79,7 @@ export default function Home() {
                     </div>
                 </section>
 
-                <section className='section assortment' id='assortment' aria-labelledby='assortment-title'>
-                    <div className='container'>
-                        <p className='eyebrow'>На каждый день</p>
-                        <h2 id='assortment-title'>За чем заглянуть?</h2>
-
-                        <p className='section-description'>
-                            Пример разделов будущей витрины. Перед публикацией уточним ассортимент магазина.
-                        </p>
-
-                        <div className='category-grid'>
-                            {categories.map(category => (
-                                <article className='category-card' key={category.number}>
-                                    <span className='category-number' aria-hidden='true'>
-                                        {category.number}
-                                    </span>
-                                    <h3>{category.title}</h3>
-                                    <p>{category.description}</p>
-                                </article>
-                            ))}
-                        </div>
-                    </div>
-                </section>
+                <Assortment />
 
                 <section className='section' id='about' aria-labelledby='about-title'>
                     <div className='container about-grid'>
