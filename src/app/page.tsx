@@ -1,6 +1,7 @@
 import Image from 'next/image'
 import Assortment from '@/components/Assortment'
 import MobileVisitBar from '@/components/MobileVisitBar'
+import StorefrontConcept from '@/components/StorefrontConcept'
 
 export default function Home() {
     return (
@@ -60,7 +61,6 @@ export default function Home() {
                         <div className='hero-visual'>
                             <div className='hero-photo'>
                                 <Image
-                                    // src='/images/hero.jpg'
                                     src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/images/hero.jpg`}
                                     alt='На столе — вареники, борщ, десерт и чашка чая'
                                     fill
@@ -106,48 +106,61 @@ export default function Home() {
                 </section>
 
                 <section className='section contacts' id='contacts' aria-labelledby='contacts-title'>
-                    <div className='container contacts-grid'>
-                        <div>
-                            <p className='eyebrow'>До встречи в Буфетте</p>
+                    <div className='container'>
+                        <div className='contacts-grid'>
+                            <div>
+                                <p className='eyebrow'>Буфетта на Доломановском</p>
 
-                            <h2 id='contacts-title'>Загляните в гости.</h2>
+                                <h2 id='contacts-title'>Как нас найти</h2>
 
-                            <p className='section-description'>
-                                Ждём вас на Пушкинской — загляните познакомиться с «Буфеттой» и выбрать что-нибудь вкусное.
-                            </p>
+                                <p className='section-description'>
+                                    Наш адрес — Ростов-на-Дону, Доломановский пер., 19. Ниже показываем концепцию будущего
+                                    оформления входа.
+                                </p>
 
-                            <div className='hero-actions'>
-                                <a
-                                    className='button button-primary'
-                                    href='https://yandex.ru/maps/?mode=routes&rtext=~Ростов-на-Дону%2C%20Пушкинская%20улица%2C%202'
-                                    target='_blank'
-                                    rel='noopener noreferrer'
-                                >
-                                    Построить маршрут
-                                    <span aria-hidden='true'>↗</span>
-                                </a>
+                                <div className='hero-actions'>
+                                    <a
+                                        className='button button-primary'
+                                        href={
+                                            'https://yandex.ru/maps/?mode=routes&rtext=~' +
+                                            encodeURIComponent('Ростов-на-Дону, Доломановский пер., 19')
+                                        }
+                                        target='_blank'
+                                        rel='noopener noreferrer'
+                                    >
+                                        Построить маршрут
+                                        <span aria-hidden='true'>↗</span>
+                                    </a>
+                                </div>
                             </div>
+
+                            <dl className='contact-details'>
+                                <div>
+                                    <dt>Адрес</dt>
+                                    <dd>
+                                        Ростов-на-Дону,
+                                        <br />
+                                        пер. Доломановский, 19
+                                    </dd>
+                                </div>
+
+                                <div>
+                                    <dt>Часы работы</dt>
+                                    <dd>
+                                        Ежедневно, <time dateTime='08:00'>08:00</time>
+                                        {' — '}
+                                        <time dateTime='23:00'>23:00</time>
+                                    </dd>
+                                </div>
+
+                                <div>
+                                    <dt>Входная группа</dt>
+                                    <dd>В процессе строительства</dd>
+                                </div>
+                            </dl>
                         </div>
 
-                        <dl className='contact-details'>
-                            <div>
-                                <dt>Адрес</dt>
-                                <dd>
-                                    Ростов-на-Дону,
-                                    <br />
-                                    ул. Пушкинская, 2
-                                </dd>
-                            </div>
-
-                            <div>
-                                <dt>Часы работы</dt>
-                                <dd>
-                                    Ежедневно, <time dateTime='08:00'>08:00</time>
-                                    {' — '}
-                                    <time dateTime='23:00'>23:00</time>
-                                </dd>
-                            </div>
-                        </dl>
+                        <StorefrontConcept />
                     </div>
                 </section>
             </main>
