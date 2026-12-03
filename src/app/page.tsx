@@ -1,5 +1,6 @@
 import Image from 'next/image'
 import Assortment from '@/components/Assortment'
+import MobileVisitBar from '@/components/MobileVisitBar'
 
 export default function Home() {
     return (
@@ -159,6 +160,8 @@ export default function Home() {
                     <p>Гастрокулинария · Ждём в гости</p>
                 </div>
             </footer>
+
+            <MobileVisitBar />
         </>
     )
 }
