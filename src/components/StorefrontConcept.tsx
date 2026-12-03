@@ -7,7 +7,7 @@ export default function StorefrontConcept() {
         <figure className='storefront-concept'>
             <div className='storefront-concept-image'>
                 <Image
-                    src={`${basePath}/images/storefront-concept.jpg`}
+                    src={`${basePath}/images/storefront-concept.webp`}
                     alt='Концепция будущего фасада Буфетты: деревянное обрамление витрины, тёплая подсветка и вывеска'
                     fill
                     sizes='(max-width: 1200px) calc(100vw - 40px), 1160px'

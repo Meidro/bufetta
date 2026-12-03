@@ -58,7 +58,7 @@ export default function Assortment() {
                                 >
                                     <span className='menu-photo'>
                                         <Image
-                                            src={`${basePath}${item.image}`}
+                                            src={`${basePath}${item.thumbnail}`}
                                             alt={item.alt}
                                             fill
                                             sizes='(max-width: 600px) calc(100vw - 40px), (max-width: 1000px) 50vw, 390px'

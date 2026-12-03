@@ -61,7 +61,7 @@ export default function Home() {
                         <div className='hero-visual'>
                             <div className='hero-photo'>
                                 <Image
-                                    src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/images/hero.jpg`}
+                                    src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ''}/images/hero.webp`}
                                     alt='На столе — вареники, борщ, десерт и чашка чая'
                                     fill
                                     sizes='(max-width: 900px) calc(100vw - 40px), 500px'
